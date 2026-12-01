@@ -3,6 +3,7 @@
 >
 > For history changelogs, check [Page 1](https://github.com/RavenfieldCommunity/HavenM/blob/26628c863f99de628b9c0bedaf1bd393366aa81c/CHANGELOG.md)
 ## Update — 12/1/2026
+- Fixed an oversight which result in ai start firing through wall and floor even before they can see their target. 
 - Tweaked the thrust input so the heli ai should fly faster now, like in vanilla .
 ## Update — 11/30/2026
 - Improved Ai mounted weapon accuracy (Especially on Ai door gunner on helicopter and aircraft) .
