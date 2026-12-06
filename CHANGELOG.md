@@ -2,6 +2,13 @@
 > [!tip]
 >
 > For history changelogs, check [Page 1](https://github.com/RavenfieldCommunity/HavenM/blob/26628c863f99de628b9c0bedaf1bd393366aa81c/CHANGELOG.md)
+## Update — 12/6/2026
+- Added a new system which try to optimize the way projectile work, turning them into raycast so it take a load off the game + some tweak the ai movement. 
+- Tweaked the ai detection code so it more natural.
+- Tweaked C4 deployment on Ai so throughout the battle, the ai c4 traps will naturally move forward with the frontline as the ai c4 when drop over 4 time will make the oldest one despawn to save performance. 
+-Improved the batching code 
+- Added proper visual culling for actor, weapon and vehicles to save up on extra performance 
+- Added an ai movement code for line of sight movement for infantry so the ai behave better in cqc environment.
 ## Update — 12/2/2026
 - Added a few general optimization for heli/airplane/vehicle steering behavior and a way to check for high performance impact behavior which only help me but should be useful for general player and bug/performance report.
 
