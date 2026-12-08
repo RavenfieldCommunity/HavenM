@@ -3,6 +3,7 @@
 >
 > For history changelogs, check [Page 1](https://github.com/RavenfieldCommunity/HavenM/blob/26628c863f99de628b9c0bedaf1bd393366aa81c/CHANGELOG.md)
 ## Update — 12/8/2026
+-Hot fix seated visual culling problem.
 - Reverted Vehicle culling system because of the increase strain on CPU.
 - Reverted AI detection change.
 - Added visual culling of actor and weapon, added a 100m culling distance for weapons render, so outside of 100m, ai weapon will stop render to save FPS. 
