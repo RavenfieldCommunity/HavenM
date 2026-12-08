@@ -5,6 +5,7 @@
 ## Update — 12/8/2026
 - Reverted Vehicle culling system because of the increase strain on CPU.
 - Reverted AI detection change.
+- Added visual culling of actor and weapon, added a 100m culling distance for weapons render, so outside of 100m, ai weapon will stop render to save FPS. 
 
 ## Update — 12/6/2026
 - Added a new system which try to optimize the way projectile work, turning them into raycast so it take a load off the game + some tweak the ai movement. 
