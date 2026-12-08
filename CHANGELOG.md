@@ -2,6 +2,9 @@
 > [!tip]
 >
 > For history changelogs, check [Page 1](https://github.com/RavenfieldCommunity/HavenM/blob/26628c863f99de628b9c0bedaf1bd393366aa81c/CHANGELOG.md)
+## Update — 12/8/2026
+- Reverted Vehicle culling system because of the increase strain on CPU.
+
 ## Update — 12/6/2026
 - Added a new system which try to optimize the way projectile work, turning them into raycast so it take a load off the game + some tweak the ai movement. 
 - Tweaked the ai detection code so it more natural.
