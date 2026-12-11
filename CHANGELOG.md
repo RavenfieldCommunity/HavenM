@@ -2,6 +2,17 @@
 > [!tip]
 >
 > For history changelogs, check [Page 1](https://github.com/RavenfieldCommunity/HavenM/blob/26628c863f99de628b9c0bedaf1bd393366aa81c/CHANGELOG.md)
+## Update — 12/11/2026
+- Optimized the vehicle terrain check.
+- Attack runs: tweaked the timing so aircraft can do more attack runs, optimized AI target positioning, and fixed an issue that let AI curve their laser-guided missiles unrealistically.
+- New repair system that bypasses the physical check to keep AI vehicle repairs more consistent, plus tweaks to the tracking system.
+- Tweaked the missile system — AI movement for both laser- and wire-guided missiles now feels more like the player's and less like an aim hack.
+- Increased weapon render cull range to 250m (from 100m).
+- Fixed a weird bug that made helicopters bob up and down during attack runs.
+- Added a steering checker for airplanes so they react better in certain situations.
+- Added an airplane throttle so they don't keep flying at full speed when the enemy aircraft in front of them is too close (prevents crashes when a fighter tries to shoot down a slower bomber).
+- Tweaked target-seeking missile smoothing so it looks more natural.
+- Tweaked damagezone flee check.
 ## Update — 12/8/2026
 - Hot fix seated visual culling problem.
 - Reverted Vehicle culling system because of the increase strain on CPU.
