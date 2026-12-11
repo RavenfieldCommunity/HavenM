@@ -13,6 +13,7 @@
 - Added an airplane throttle so they don't keep flying at full speed when the enemy aircraft in front of them is too close (prevents crashes when a fighter tries to shoot down a slower bomber).
 - Tweaked target-seeking missile smoothing so it looks more natural.
 - Tweaked damagezone flee check.
+
 ## Update — 12/8/2026
 - Hot fix seated visual culling problem.
 - Reverted Vehicle culling system because of the increase strain on CPU.
