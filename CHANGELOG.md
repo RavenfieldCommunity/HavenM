@@ -4,6 +4,7 @@
 > For history changelogs, check [Page 1](https://github.com/RavenfieldCommunity/HavenM/blob/26628c863f99de628b9c0bedaf1bd393366aa81c/CHANGELOG.md)
 ## Update — 12/12/2026
 - Updated to the latest EA41
+- Tweaked airplane Ai and steering behavior.
 - Added a new brain system to try and replace the ai infantry squad processing which make all ai on a squad connected via one brain so the system and CPU should take less load by instead of processing one actor at a time, it process multiple actor in a squad at once so AI squads feel more connected, all squad brain are connected to the team commander.
 - Added ability for infantry squad to merge when their member are low, under 3 members with the max merge size of 8 members.
 <img width=878 height=505 alt=image src=https://github.com/user-attachments/assets/224a7688-388f-41e1-ba0d-257d95ca47de />
