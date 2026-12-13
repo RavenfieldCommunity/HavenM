@@ -2,6 +2,8 @@
 > [!tip]
 >
 > For history changelogs, check [Page 1](https://github.com/RavenfieldCommunity/HavenM/blob/26628c863f99de628b9c0bedaf1bd393366aa81c/CHANGELOG.md)
+## Update — 12/13/2026
+- Fixed actor not rendering on certain gamemode.
 ## Update — 12/12/2026
 - Updated to the latest EA41
 - Tweaked airplane Ai and steering behavior.
