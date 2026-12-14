@@ -5,7 +5,8 @@
 
 ## Update — 12/14/2026
 - Tweaked Helicopter pickup .
-
+- Reverted missile guidance
+- Tweaked repair system
 ## Update — 12/13/2026
 - Fixed actor not rendering on certain gamemode.
 ## Update — 12/12/2026
