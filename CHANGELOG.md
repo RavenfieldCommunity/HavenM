@@ -3,6 +3,21 @@
 >
 > For history changelogs, check [Page 1](https://github.com/RavenfieldCommunity/HavenM/blob/26628c863f99de628b9c0bedaf1bd393366aa81c/CHANGELOG.md)
 
+## Update — 12/23/2026
+- Tweaked firing and missile movement systems.
+- Improved AI target detection and acquisition in CQC, where the brain system previously struggled.
+- Increased AI update rates for CIWS and vehicles requiring countermeasures, improving reaction times.
+- Fixed ground AI targeting logic, allowing squads to engage otherwise unsuitable ground targets only when no better targets are available.
+- Improved anti-air targeting so AI stops firing when obstacles block line of sight to aircraft, reducing wasted ammunition.
+- Tweaked seated AI accuracy.
+- Increased leading-fire leniency, allowing CIWS and anti-air AI to lead targets further along their predicted movement without waiting for additional burst opportunities.
+- Improved helicopter passenger drop-off AI so deployed passengers move toward their assigned capture objectives.
+- Fixed a bug causing AI to constantly fall over.
+- Added a 50m dismount distance for transport vehicles with driver-seat-mounted weapons.
+- Replaced several  checks with  to ensure alternative weapons are properly detected.
+- Improved weapon configuration tolerance by validating available muzzles and falling back to a valid muzzle when necessary, preventing invalid firing direction calculations.
+- Tweaked the AI mounted weapon switching system.
+
 ## Update — 12/14/2026
 - Tweaked Helicopter pickup .
 - Reverted missile guidance
