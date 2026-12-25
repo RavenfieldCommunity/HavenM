@@ -2,6 +2,11 @@
 > [!tip]
 >
 > For history changelogs, check [Page 1](https://github.com/RavenfieldCommunity/HavenM/blob/26628c863f99de628b9c0bedaf1bd393366aa81c/CHANGELOG.md)
+## Update — 12/25/2026
+- Fixed damagezone check for ai so they no longer incorrectly flee from damage zone that are no where near them.
+- Tweaked helicopter altidue correction error so the heli doesn't have to constantly  adjust their height and lower their speed when flying around.
+- Tweaked Ai  detection system 
+- Added a check to prevent squad merge/teamcommander from forcing ai squad that are within 100m of their capture objective position so they still can capture their target without being re directed to other order by the teamcommander or squad merge, added a few tweak to the squad brain to make sure they don't override capture movement of ai squad.
 
 ## Update — 12/23/2026
 - Tweaked firing and missile movement systems.
