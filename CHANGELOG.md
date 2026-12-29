@@ -2,6 +2,10 @@
 > [!tip]
 >
 > For history changelogs, check [Page 1](https://github.com/RavenfieldCommunity/HavenM/blob/26628c863f99de628b9c0bedaf1bd393366aa81c/CHANGELOG.md)
+## Update — 12/29/2026
+- Added ability for Ai and Player to deploy Turret using their ammo bag and a customizable option to blacklist turrets in the config so Ai doesn't automatically deploy a functional SAM .
+- AI deploy their turret on reaction to taking fire, having target, defenses, Ai will not deploy turret randomly but rather deploy them as reaction to existing threat so you won't see Anti Air Turret being deploy on map without aircraft or not actively having enemy aircraft threat flying around, the Ai will deploy then undeploy their turret on death or when they required to leave, the Ai require ammo box to deploy their turret and Ai squad can only deploy one turret at a time.
+-  Tweaked the Ai detection system.
 ## Update — 12/25/2026
 - Fixed damagezone check for ai so they no longer incorrectly flee from damage zone that are no where near them.
 - Tweaked helicopter altidue correction error so the heli doesn't have to constantly  adjust their height and lower their speed when flying around.
