@@ -3,7 +3,7 @@
 >
 > For history changelogs, check [Page 1](https://github.com/RavenfieldCommunity/HavenM/blob/26628c863f99de628b9c0bedaf1bd393366aa81c/CHANGELOG.md)
 ## Update — 12/30/2026
-- Fixed an issue result large FPS drop from the new Ai Line of sight system.
+-  Reverted the Ai Line of sight system.
 - Tweaked the Ai targeting and firing.
 
 ## Update — 12/29/2026
