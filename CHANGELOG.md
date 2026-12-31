@@ -3,6 +3,11 @@
 >
 > For history changelogs, check [Page 1](https://github.com/RavenfieldCommunity/HavenM/blob/26628c863f99de628b9c0bedaf1bd393366aa81c/CHANGELOG.md)
 
+## Update — 1/1/2027
+- Tweaked vehicle terrain check so shallow water doesn't stop vehicle from moving through it.
+- Tweaked Ai update and Ai vision system for optimization reason.
+- Tweaked Ai targeting system.
+
 ## Update — 12/31/2026
 - Tweaked FPSACTOR ( player input and control) so certain input doesn't get bug out
 
