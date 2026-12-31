@@ -3,6 +3,9 @@
 >
 > For history changelogs, check [Page 1](https://github.com/RavenfieldCommunity/HavenM/blob/26628c863f99de628b9c0bedaf1bd393366aa81c/CHANGELOG.md)
 
+## Update — 12/31/2026
+- Tweaked FPSACTOR ( player input and control) so certain input doesn't get bug out
+
 ## Update — 12/30/2026
 - Tweaked the Ai targeting and firing.
 
