@@ -4,6 +4,8 @@
 > For history changelogs, check [Page 1](https://github.com/RavenfieldCommunity/HavenM/blob/26628c863f99de628b9c0bedaf1bd393366aa81c/CHANGELOG.md)
 
 ## Update — 1/1/2027
+- Added proper soldier portrait
+- Fixed a problem which result in weird motion sickness inducing effect when aim down sight when using Certain vehicle 
 - Tweaked vehicle terrain check so shallow water doesn't stop vehicle from moving through it.
 - Tweaked Ai update and Ai vision system for optimization reason.
 - Tweaked Ai targeting system.
