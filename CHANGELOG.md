@@ -3,6 +3,10 @@
 >
 > For history changelogs, check [Page 1](https://github.com/RavenfieldCommunity/HavenM/blob/26628c863f99de628b9c0bedaf1bd393366aa81c/CHANGELOG.md)
 
+## Update — 1/2/2027
+- Added a Ai combat movement system which allow for member on a squad to no longer be dog walk by the squad leader but become their own with seperate movement yet still obeying the formation and order and allow squad members to also try to use more diverse path to a point .
+- Added a proper system to disable squad vehicle staggered exit in the mutator.
+
 ## Update — 1/1/2027
 - Added proper soldier portrait
 - Tweaked the AI brain and squad system update so the squad brain doesn't rely on the aiactorcontroller class but on the actormanager class
