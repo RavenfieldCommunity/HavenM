@@ -5,6 +5,8 @@
 
 ## Update — 1/1/2027
 - Added proper soldier portrait
+- Tweaked the AI brain and squad system update so the squad brain doesn't rely on the aiactorcontroller class but on the actormanager class
+- Tweaked Player order input activation
 - Fixed a problem which result in weird motion sickness inducing effect when aim down sight when using Certain vehicle 
 - Tweaked vehicle terrain check so shallow water doesn't stop vehicle from moving through it.
 - Tweaked Ai update and Ai vision system for optimization reason.
